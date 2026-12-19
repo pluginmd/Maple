@@ -22,6 +22,7 @@ assets!(
     "icons/apps/dropbox.png",
     "icons/apps/evernote.png",
     "icons/apps/gitlab.png",
+    "icons/apps/health-vietnam.png",
     "icons/apps/home-assistant.png",
     "icons/apps/intercom.png",
     "icons/apps/linear.png",

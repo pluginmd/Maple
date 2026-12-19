@@ -13,6 +13,7 @@ trademark of its owner and is used only to identify that app. Fetched 2026-11-04
 | dropbox | https://fjord.dropboxstatic.com/warp/conversion/dropbox/warp/icons/Dropbox-logo-nav.svg |
 | evernote | https://evernote.com/images/evernote-logo-icon.svg |
 | gitlab | https://about.gitlab.com/images/ico/favicon-192x192.png |
+| health-vietnam | https://healthvietnam.com/apple-touch-icon.png |
 | home-assistant | https://github.com/home-assistant.png (verified organization) |
 | intercom | https://github.com/intercom.png (verified organization) |
 | linear | https://linear.app/static/favicon.svg |

@@ -143,6 +143,19 @@
     }
   },
   {
+    "id": "health-vietnam",
+    "name": "Health Vietnam",
+    "summary": "Search evidence-based medical guides and clinical calculators",
+    "category": "productivity",
+    "connect": {
+      "type": "streamable-http",
+      "url": "https://healthvietnam.com/mcp"
+    },
+    "auth": {
+      "kind": "none"
+    }
+  },
+  {
     "id": "atlassian",
     "registry": "com.atlassian/atlassian-mcp-server",
     "name": "Jira and Confluence",
